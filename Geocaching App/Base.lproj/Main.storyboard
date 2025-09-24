@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="V5I-3m-Ehb">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Image references" minToolsVersion="12.0"/>
+        <capability name="Map view configurations" minToolsVersion="14.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Map View Controller-->
+        <scene sceneID="YxJ-eA-Ngm">
+            <objects>
+                <viewController storyboardIdentifier="MapViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="V5I-3m-Ehb" customClass="MapViewController" customModule="Geocaching_App" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="h33-te-lRW">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <mapView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qEg-rA-509">
+                                <rect key="frame" x="0.0" y="118" width="393" height="666"/>
+                                <standardMapConfiguration key="preferredConfiguration"/>
+                            </mapView>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rdz-F2-pRg">
+                                <rect key="frame" x="303" y="694" width="60" height="60"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="60" id="TAO-zv-rcU"/>
+                                    <constraint firstAttribute="height" constant="60" id="XqO-Ht-rxr"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain">
+                                    <imageReference key="image" image="ic_center" symbolScale="large" renderingMode="original"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="recenterTapped:" destination="V5I-3m-Ehb" eventType="touchUpInside" id="zLu-g1-i7g"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="dbT-SC-ZH3"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="dbT-SC-ZH3" firstAttribute="trailing" secondItem="qEg-rA-509" secondAttribute="trailing" id="AW1-zI-ytH"/>
+                            <constraint firstItem="dbT-SC-ZH3" firstAttribute="trailing" secondItem="rdz-F2-pRg" secondAttribute="trailing" constant="30" id="EgT-AD-0rf"/>
+                            <constraint firstItem="qEg-rA-509" firstAttribute="leading" secondItem="dbT-SC-ZH3" secondAttribute="leading" id="Tk9-vy-BAu"/>
+                            <constraint firstItem="qEg-rA-509" firstAttribute="top" secondItem="dbT-SC-ZH3" secondAttribute="top" id="UC3-3k-Dpb"/>
+                            <constraint firstItem="dbT-SC-ZH3" firstAttribute="bottom" secondItem="qEg-rA-509" secondAttribute="bottom" id="jzr-wU-D6L"/>
+                            <constraint firstItem="dbT-SC-ZH3" firstAttribute="bottom" secondItem="rdz-F2-pRg" secondAttribute="bottom" constant="30" id="rBR-yw-VpA"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="mapView" destination="qEg-rA-509" id="Uda-fC-N1e"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="lzg-OY-5Sb" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1005" y="0.0"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="ic_center" width="32" height="32"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

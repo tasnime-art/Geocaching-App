@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Point N1",
+    "latitude": 36.80328287196125,
+    "longitude": 10.181502
+  },
+  {
+    "name": "Point N2",
+    "latitude": 36.803850,
+    "longitude": 10.180950380382221
+  },
+  {
+    "name": "Point N3",
+    "latitude": 36.80328287196125,
+    "longitude": 10.180200
+  },
+  {
+    "name": "Point N4",
+    "latitude": 36.802500,
+    "longitude": 10.180950380382221
+  },
+  {
+    "name": "Point N5",
+    "latitude": 36.803600,
+    "longitude": 10.181300
+  },
+  {
+    "name": "Point N6",
+    "latitude": 36.802900,  
+    "longitude": 10.180500
+  }
+]

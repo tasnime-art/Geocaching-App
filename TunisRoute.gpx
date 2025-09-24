@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<gpx version="1.1" creator="Xcode">
+
+    <!--
+     Waypoints for simulating movement in Tunisia.
+    -->
+
+    <wpt lat="36.80328287196125" lon="10.181502">
+        <name>Point N1</name>
+        <time>2025-09-17T12:00:00Z</time>
+    </wpt>
+    
+    <wpt lat="36.803850" lon="10.180950380382221">
+        <name>Point N2</name>
+        <time>2025-09-17T12:00:10Z</time>
+    </wpt>
+    
+    <wpt lat="36.80328287196125" lon="10.180200">
+        <name>Point N3</name>
+        <time>2025-09-17T12:00:20Z</time>
+    </wpt>
+    
+    <wpt lat="36.802500" lon="10.180950380382221">
+        <name>Point N4</name>
+        <time>2025-09-17T12:00:30Z</time>
+    </wpt>
+    
+    <wpt lat="36.803600" lon="10.181300">
+        <name>Point N5</name>
+        <time>2025-09-17T12:00:40Z</time>
+    </wpt>
+    
+    <wpt lat="36.802900" lon="10.180500">
+        <name>Point N6</name>
+        <time>2025-09-17T12:00:50Z</time>
+    </wpt>
+
+</gpx>
